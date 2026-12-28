@@ -367,7 +367,7 @@
     <project.reporting.outputEncoding>utf-8</project.reporting.outputEncoding>
     <project.build.sourceEncoding>utf-8</project.build.sourceEncoding>
     <project.build.outputTimestamp>2026-12-15T19:03:02Z</project.build.outputTimestamp>
-    <micrometer.version>1.18.0</micrometer.version>
+    <micrometer.version>1.18.1</micrometer.version>
     <maven.compiler.release>11</maven.compiler.release>
   </properties>
 
